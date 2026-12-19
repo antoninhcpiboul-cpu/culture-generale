@@ -1,4 +1,4 @@
-const CACHE='revise-v9-local-3',root=self.registration.scope;
+const CACHE='revise-v9-local-4',root=self.registration.scope;
 const index=new URL('index.html',root).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(CACHE);
